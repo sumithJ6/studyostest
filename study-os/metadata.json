@@ -1,0 +1,7 @@
+{
+  "name": "Study OS",
+  "description": "Your all-in-one student workspace. Schedule, share notes, and collaborate.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
